@@ -8,3 +8,9 @@
     background-color: #17152D;
     border: 3px, solid #252047;
 }
+
+.navList{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}

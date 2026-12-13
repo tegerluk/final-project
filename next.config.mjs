@@ -5,6 +5,9 @@ const nextConfig = {
   partialPrefetching: true,
   reactCompiler: true,
   agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 };
 
 export default nextConfig;
