@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
+import { patchFetch } from "next/dist/server/app-render/entry-base";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,6 +27,10 @@ const linksArray = [
     title: "Products",
     path: "/products",
   },
+  {
+    title: "Crud",
+    path: "/crud"
+  }
 ];
 
 export default function RootLayout({ children }) {
