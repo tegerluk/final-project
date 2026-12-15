@@ -1,6 +1,6 @@
-import Loading from "../loading/loading";
+import Loading from "../loading";
 
 export default function LoadingTest() {
-  return <Loading />;
-  
+  // return <Loading />;
+  throw new Error("testing")
 }
