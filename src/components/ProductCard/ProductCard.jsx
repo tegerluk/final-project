@@ -22,8 +22,8 @@ const ProductCard = ({ title, id, image, price, data }) => {
         onError={() => setError(true)}
       />
       <div className={styles.info_cont}>
-        <h3>{title}</h3>
-        <span>{data?.color}</span>
+        <h3>{ title || "unknown"}</h3>
+
       </div>
     </div>
   );

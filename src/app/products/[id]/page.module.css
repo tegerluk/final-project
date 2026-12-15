@@ -1,0 +1,28 @@
+.main_cont{
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: 90vh;
+} 
+
+
+.product_cont{
+    display: flex;
+}
+
+.img_cont{
+    width: 100%;
+}
+
+.product_image{
+    width: 100%;    
+    max-width: 600px;
+    height: auto;
+}
+
+@media (max-width: 637px) {
+  .product_cont {
+    flex-direction: column;
+  }
+}

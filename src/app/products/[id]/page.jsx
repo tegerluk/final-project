@@ -11,15 +11,15 @@ const ProductPage = async ({ params }) => {
   const isImgOk = await fetch(image);
 
   return (
-    <main className={styles.mainCont}>
-      <div className={styles.productCont}>
-        <div className={styles.imgCont}>
+    <main className={styles.main_cont}>
+      <div className={styles.product_cont}>
+        <div className={styles.img_cont}>
           <Image
-            src={isImgOk.ok ? image : "/image-placeholder.png"}
+            src={isImgOk.ok ? image : "/image-off.svg"}
             alt={title}
-            width={400}
+            width={600}
             height={300}
-            className={styles.productImage}
+            className={styles.product_image}
             loading={"eager"}
           />
         </div>

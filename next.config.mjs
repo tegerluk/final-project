@@ -13,6 +13,8 @@ const nextConfig = {
       { protocol: "https", hostname: "fakestoreapi.com", pathname: "/**" },
       { protocol: "https", hostname: "cdn.dummyjson.com", pathname: "/**" },
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },
+      {protocol: "https", hostname: "shared.fastly.steamstatic.com", pathname: "/store_item_assets/**"},
+
     ],
   },
 };

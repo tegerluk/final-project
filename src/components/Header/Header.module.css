@@ -14,3 +14,13 @@
     gap: 30px;
     list-style-type: none;
 }
+
+.navList li {
+    transition: color 0.3s ease, transform 0.3s ease;
+    
+}
+
+.navList li:hover{
+    color: #D6B98C;
+    transform: scale(1.05);
+}
