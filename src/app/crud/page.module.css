@@ -1,0 +1,10 @@
+.main_cont{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.main_cont input {
+    margin: 10px 20px;
+}

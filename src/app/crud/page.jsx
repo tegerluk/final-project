@@ -49,7 +49,7 @@ const Crud = () => {
   };
 
   return (
-    <main className={styles.mainCont}>
+    <main className={styles.main_cont}>
       <label htmlFor="title">Product Title:</label>
       <input
         value={title}
