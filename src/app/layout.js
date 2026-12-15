@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
+import Footer from "@/components/Footer/Footer"
 import { patchFetch } from "next/dist/server/app-render/entry-base";
 
 const geistSans = Geist({
@@ -39,6 +40,7 @@ export default function RootLayout({ children }) {
       <body>
         <Header navigationData={linksArray}/>
         {children}
+        <Footer navigationData={linksArray}/>
         </body>
     </html>
   );

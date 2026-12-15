@@ -2,7 +2,7 @@
     width: 100%;
     padding: 20px 20px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     margin: 0 auto;
     background-color: #17152D;
