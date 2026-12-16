@@ -1,6 +1,7 @@
 
 html {
   height: 100%;
+  font-family:cursive;
 }
 
 html,
@@ -15,7 +16,7 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #171B2E;

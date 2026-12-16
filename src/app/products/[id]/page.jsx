@@ -26,8 +26,8 @@ const ProductPage = async ({ params }) => {
         <div className={styles.productinfo_cont}>
           <h1>{title}</h1>
           <h4 className={styles.category}>{category} </h4>
-          <p>{description}</p>
-          <span className ={styles.price}>{price + "₾"}</span>
+          <p className={styles.description}>{description}</p>
+          <h2 className ={styles.price}>{price + "₾"}</h2>
         </div>
       </div>
     </main>

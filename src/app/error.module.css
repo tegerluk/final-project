@@ -1,0 +1,26 @@
+.main{
+    height: 90vh;
+}
+
+.error_cont{
+    width: fit-content;
+    margin: 0 auto;
+
+}
+
+.error_cont button{
+    background-color: rgb(105, 11, 11);
+    color: rgb(241, 154, 154);
+    border: solid 2px rgb(80, 0, 0);
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+.error_cont button:hover{
+    box-shadow:
+        0 0 10px rgba(174, 19, 19, 0.3),
+        0 0 10px rgba(255, 0, 0, 0.3),
+        0 0 10px rgba(120, 150, 255, 0.3);
+}

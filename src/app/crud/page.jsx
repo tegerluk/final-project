@@ -110,7 +110,7 @@ const Crud = () => {
         <button className={styles.btn} id={styles.delete} onClick={deleteProduct}>
           Delete a Specific Game
         </button>
-        </div>
+      </div>
 
     </main>
   );

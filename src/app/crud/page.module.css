@@ -1,5 +1,4 @@
 .main_cont{
-    height: 90vh;
     display: flex;
     flex-direction: column;
     margin: 0 auto;
@@ -24,7 +23,7 @@
 }
 
 .main_cont button{
-    background-color: #D6B98C;
+    background-color: #20263A;
     padding: 15px;
     font-weight: 700;
     border-radius: 8px;
@@ -34,9 +33,40 @@
     display: flex;
     justify-content: space-between;
     gap: 20px;
+
+}
+
+.buttons_cont button{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.buttons_cont button:hover{
+    transform: scale(1.05);
+    box-shadow:
+        0 0 20px rgba(120, 150, 255, 0.15),
+        0 0 20px rgba(120, 150, 255, 0.10),
+        0 0 20px rgba(120, 150, 255, 0.05);
 }
 
 #delete{
     background-color: rgb(105, 11, 11);
     color: rgb(241, 154, 154);
+    border: solid 2px rgb(80, 0, 0);
+}
+
+#delete:hover{
+    box-shadow:
+        0 0 10px rgba(174, 19, 19, 0.3),
+        0 0 10px rgba(255, 0, 0, 0.3),
+        0 0 10px rgba(120, 150, 255, 0.3);
+}
+
+@media (max-width: 574px) {
+  .buttons_cont {
+    flex-direction: column;
+  }
+  .main_cont{
+    width: 90%;
+    padding: 20px;
+  }
 }

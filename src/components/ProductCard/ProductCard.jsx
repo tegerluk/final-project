@@ -24,7 +24,7 @@ const ProductCard = ({ title, id, image, price, category}) => {
       <div className={styles.info_cont}>
         <h3 className={styles.title}>{ title || "unknown"}</h3>
         <h5 className={styles.category}>{category} </h5>
-        <h4 className={styles.price}>${ price || "???"} </h4>
+        <h4 className={styles.price}>{ price || "???"}₾ </h4>
       </div>
     </div>
   );
