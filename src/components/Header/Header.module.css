@@ -16,11 +16,13 @@
 }
 
 .navList li {
-    transition: color 0.3s ease, transform 0.3s ease;
+    transition: color 0.3s ease, transform 0.3s ease, border-bottom 0.3s ease;
+    height: 100%;
     
 }
 
 .navList li:hover{
-    color: #D6B98C;
+    color: #8178B5;
     transform: scale(1.05);
+    border-bottom: solid 2px #8178B5;
 }

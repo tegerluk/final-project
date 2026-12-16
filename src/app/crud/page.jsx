@@ -56,53 +56,62 @@ const Crud = () => {
         type="text"
         name="product title"
         id="title"
-        placeholder="title"
+        className={styles.crud_input}
+        placeholder="Enter the game title"
         onChange={(e) => setTitle(e.target.value)}
       />
       <input
         value={description}
         type="text"
         name="product description"
-        placeholder="description"
+        className={styles.crud_input}
+        placeholder="Enter the game description"
         onChange={(e) => setDescription(e.target.value)}
       />
       <input
         value={category}
         type="text"
-        name="product category"
+        name="The game category"
+        className={styles.crud_input}
         placeholder="category"
         onChange={(e) => setCategory(e.target.value)}
       />
       <input
         value={price}
-        type="text"
+        type="number"
         name="price"
-        placeholder="price"
-        onChange={(e) => setPrice(Number(e.target.value))}
+        className={styles.crud_input}
+        placeholder="Price"
+        onChange={(e) => setPrice(e.target.value)}
       />
       <input
         value={image}
         type="text"
         name="image"
-        placeholder="product image url"
+        className={styles.crud_input}
+        placeholder="Game image url"
         onChange={(e) => setImage(e.target.value)}
       />
       <input
         value={id}
         type="number"
         name="id"
-        placeholder="id to edit product"
+        className={styles.crud_input}
+        placeholder="Enter the game ID to edit"
         onChange={(e) => setId(Number(e.target.value))}
       />
-      <button className={styles.btn} onClick={submitProduct}>
-        Submit new Product
-      </button>
-      <button className={styles.btn} onClick={updateProduct}>
-        Update Specific Product
-      </button>
-      <button className={styles.btn} onClick={deleteProduct}>
-        Delete Specific Product
-      </button>
+      <div className={styles.buttons_cont}>
+        <button className={styles.btn} onClick={submitProduct}>
+          Submit a new Game
+        </button>
+        <button className={styles.btn} onClick={updateProduct}>
+          Update a Specific Game
+        </button>
+        <button className={styles.btn} id={styles.delete} onClick={deleteProduct}>
+          Delete a Specific Game
+        </button>
+        </div>
+
     </main>
   );
 };

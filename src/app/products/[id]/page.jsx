@@ -7,7 +7,7 @@ const ProductPage = async ({ params }) => {
   const { id } = await params;
 
   const response = await fetch(`http://localhost:3000/api/products/${id}`);
-  const { title, description, price, image } = await response.json();
+  const { title, description, price, image, category } = await response.json();
   const isImgOk = await fetch(image);
 
   return (
@@ -23,10 +23,11 @@ const ProductPage = async ({ params }) => {
             loading={"eager"}
           />
         </div>
-        <div className={styles.productInfoCont}>
-          <h2>{title}</h2>
+        <div className={styles.productinfo_cont}>
+          <h1>{title}</h1>
+          <h4 className={styles.category}>{category} </h4>
           <p>{description}</p>
-          <span>{price + "₾"}</span>
+          <span className ={styles.price}>{price + "₾"}</span>
         </div>
       </div>
     </main>

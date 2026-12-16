@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
  
 
-const ProductCard = ({ title, id, image, price, data }) => {
+const ProductCard = ({ title, id, image, price, category}) => {
   const router = useRouter();
   const [isError, setError] = useState(false);
   return (
@@ -16,14 +16,15 @@ const ProductCard = ({ title, id, image, price, data }) => {
       <Image
         src={isError ? "/image-off.svg" : image}
         alt="Product Image"
-        className={styles.product_image}
+        className={styles.image}
         width={200}
         height={200}
         onError={() => setError(true)}
       />
       <div className={styles.info_cont}>
-        <h3>{ title || "unknown"}</h3>
-
+        <h3 className={styles.title}>{ title || "unknown"}</h3>
+        <h5 className={styles.category}>{category} </h5>
+        <h4 className={styles.price}>${ price || "???"} </h4>
       </div>
     </div>
   );

@@ -6,6 +6,18 @@
     height: 90vh;
 } 
 
+.category{
+    background-color: #20263A;
+    border: solid 1px #303951;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.06),
+    0 0 20px rgba(255, 255, 255, 0.04);
+    padding: 3px;
+    font-size: 12px;
+    color: #AEBBD3;
+}
 
 .product_cont{
     display: flex;
@@ -19,6 +31,10 @@
     width: 100%;    
     max-width: 600px;
     height: auto;
+        box-shadow:
+        0 0 25px rgba(120, 150, 255, 0.15),
+        0 0 55px rgba(120, 150, 255, 0.10),
+        0 0 90px rgba(120, 150, 255, 0.05);
 }
 
 @media (max-width: 637px) {
