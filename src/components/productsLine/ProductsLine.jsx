@@ -4,7 +4,7 @@ import ProductCard from "@/components/ProductCard/ProductCard";
 import getCategories from "@/lib/utils/getCategories";
 export const instant = false;
 const Products_line = async ({searchParams} ) => {
-  const products = await fetch(`http://localhost:3000/api/products`,{cache: "no-store",}
+  const products = await fetch(`https://codeitfinalproject-tau.vercel.app/api/products`,{cache: "no-store",}
 );
   const categories = await getCategories()
   const parsedData = await products.json()
