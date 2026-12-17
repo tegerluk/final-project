@@ -7,7 +7,7 @@ import getCategories from "@/lib/utils/getCategories";
 export const instant = false;
 const Products_page = async ({searchParams} ) => {
   const { category } = await searchParams;  
-  const products = await fetch(`http://localhost:3000/api/products?category=${category}`,{cache: "no-store",}
+  const products = await fetch(`https://codeitfinalproject-tau.vercel.app/api/products?category=${category}`,{cache: "no-store",}
 );
   const categories = await getCategories()
   const parsedData = await products.json();
@@ -15,7 +15,7 @@ const Products_page = async ({searchParams} ) => {
     <div className={styles.main}>
       <div className={styles.filters}>
         {categories.map((filter) => (
-          <Link className={styles.filter} key={filter} href={`http://localhost:3000/products?category=${filter}`}>{filter} </Link>
+          <Link className={styles.filter} key={filter} href={`https://codeitfinalproject-tau.vercel.app/api/products?category=${filter}`}>{filter} </Link>
         ))}
       </div>
 

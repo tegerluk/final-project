@@ -6,7 +6,7 @@ import Image from "next/image";
 const ProductPage = async ({ params }) => {
   const { id } = await params;
 
-  const response = await fetch(`http://localhost:3000/api/products/${id}`);
+  const response = await fetch(`https://codeitfinalproject-tau.vercel.app/api/products/${id}`);
   const { title, description, price, image, category } = await response.json();
   const isImgOk = await fetch(image);
 
