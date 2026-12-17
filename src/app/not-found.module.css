@@ -1,0 +1,24 @@
+.notFoundCont{
+    object-fit: contain;
+    margin: 0 auto;
+    height: 90vh;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.not_found_link{
+    background-color: #20263A;
+    padding: 10px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.not_found_link:hover{
+    transform: scale(1.05);
+    box-shadow:
+        0 0 15px rgba(120, 150, 255, 0.15),
+        0 0 15px rgba(120, 150, 255, 0.10),
+        0 0 15px rgba(120, 150, 255, 0.05);
+}

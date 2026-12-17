@@ -7,7 +7,7 @@ function Error({ error, retry }) {
     <div className={styles.main}>
         <div className={styles.error_cont}>
           <h2>{error.message}</h2>
-          <button onClick={() => retry()}>try again</button>
+          <button onClick={() => retry()}>Try again</button>
         </div>
     </div>
   );

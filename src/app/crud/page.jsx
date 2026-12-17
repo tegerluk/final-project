@@ -50,7 +50,6 @@ const Crud = () => {
 
   return (
     <main className={styles.main_cont}>
-      <label htmlFor="title">Product Title:</label>
       <input
         value={title}
         type="text"

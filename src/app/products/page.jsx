@@ -19,7 +19,6 @@ const Products_page = async ({searchParams} ) => {
         ))}
       </div>
 
-
       <div className={styles.products_list}>
         {parsedData?.map((product) => (
             <ProductCard
